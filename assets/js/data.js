@@ -1019,11 +1019,11 @@ const TEAM = [
   {
     photo: "poo.jpg",
     name: "Kongpoo Boonma",
-    nick: "Poo",
+    nick: "Phu",
     role: "Manager",
     langs: "Thai, English",
     skills: "Bookings \u00b7 Trip planning \u00b7 Guest care",
-    bio: "Poo is the one who answers when you write to us. She looks after the bookings, the pick-up times "
+    bio: "Phu is the one who answers when you write to us. She looks after the bookings, the pick-up times "
        + "and the hundred small details that decide whether a trip runs smoothly, and she knows the "
        + "programmes well enough to tell you which one actually suits you. Quick to reply, and very hard "
        + "to catch without a smile.",
