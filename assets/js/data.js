@@ -15,7 +15,7 @@ const SITE = {
   email: "bambootourchiangraith@gmail.com",
   cookingEmail: "lannahomecookingclass@gmail.com",
   cookingPhones: ["+66 95 984 8478", "+66 81 090 1805"],
-  address: "70 Moo 18, Sanpanard Rd., Wiang Muang, Chiang Rai, Thailand",
+  address: "300 Moo 13, Ban Poo Kha (behind Baan Dam Museum), Nang Lae, Mueang Chiang Rai, Chiang Rai 57100, Thailand",
   tripadvisor:
     "https://www.tripadvisor.com/Attraction_Review-g297920-d13090022-Reviews-Bamboo_Tours-Chiang_Rai_Chiang_Rai_Province.html",
   facebook: "https://www.facebook.com/bambootrekkingtour",
